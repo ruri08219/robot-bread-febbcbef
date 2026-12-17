@@ -15,7 +15,8 @@ SHA-256) and copies it to /output/entry.png.
 
 Standard library only: hashlib, os, pathlib, struct. No network, no
 randomness, no timestamps: running it twice writes byte-identical
-output.
+output. The write is atomic (temp file, then rename), so a reader
+never sees a half-written picture.
 """
 
 import hashlib

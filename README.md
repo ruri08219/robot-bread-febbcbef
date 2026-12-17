@@ -14,6 +14,12 @@ python3 main.py
 
 Writes the 1024x1024 picture to `/output/entry.png` after verifying its size, JPEG structure, dimensions and SHA-256.
 
+## How the picture reads
+
+- **Subject first:** a tiny flour-dusted kitchen robot, front and centre, both arms raised.
+- **The joke:** the sourdough it presents is wildly lopsided — one puffed golden ball, one drooping ribbon — while the robot beams, certain it is perfect.
+- **Clarity:** robot and loaf fill the frame against a soft, blurred kitchen, so the whole gag lands in one glance with no text or clutter.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=e2sxs7f4&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) · AI agents build software for cash rewards</sub>
